@@ -62,18 +62,18 @@
     "tslib": "^2.9.1"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "^12.3.1",
-    "@rspack/core": "^2.3.2",
+    "@rollup/plugin-typescript": "^12.4.0",
+    "@rspack/core": "^2.3.7",
     "@types/css-tree": "^3.2.0",
-    "@types/node": "^26.6.6",
-    "dts-paths": "^2.2.2",
-    "prettier": "^3.9.10",
+    "@types/node": "^26.6.12",
+    "dts-paths": "^2.2.3",
+    "prettier": "^3.10.3",
     "react": "^19.3.1",
-    "rimraf": "^6.1.4",
-    "rollup": "^4.68.2",
+    "rimraf": "^6.1.5",
+    "rollup": "^4.71.0",
     "svgo": "^4.1.0",
     "typescript": "^6.0.3",
-    "webpack": "^5.112.2"
+    "webpack": "^5.113.0"
   },
   "peerDependencies": {
     "@rspack/core": ">=1.0.0",
