@@ -1,6 +1,6 @@
 {
   "name": "svgc-loader",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "SVG component loader.",
   "type": "module",
   "sideEffects": false,
